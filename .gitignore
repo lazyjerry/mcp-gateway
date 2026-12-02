@@ -19,3 +19,7 @@ docs/reports/
 
 # 示範影片只存在本機，README 用同名的 gif
 docs/media/*.mp4
+
+# Claude Code 專案設定（plugin 安裝寫在這裡，只留本機）
+.claude/settings.json
+.claude/settings.local.json
